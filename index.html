@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Omar Albogdady</title>
+  <meta name="description" content="Hey! I'm Omar, a person that likes to make and learn things!">
+  <meta name="author" content="Omar Albogdady">
+  <meta name="theme-color" content="#59b3d9">
+  <meta property="og:title" content="Omar Albogdady">
+  <meta property="og:description" content="Hey! I'm Omar, a person that likes to make and learn things!">
+  <meta property="og:type" content="profile">
+  <meta name="twitter:title" content="Omar Albogdady">
+  <meta name="twitter:description" content="Hey! I'm Omar, a person that likes to make and learn things!">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="preload" as="image" href="assets/logo.png">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/momo-trust-display.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/dm-sans.woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <main class="page">
+
+    <!-- Hero -->
+    <section class="hero" id="hero" aria-label="Introduction">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path d="M0,64 C240,120 480,0 720,48 C960,96 1200,24 1440,64 L1440,120 L0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="hero-in">
+        <div class="hero-avatar-wrap">
+          <span class="site-avatar">
+            <img src="assets/logo.png" alt="Omar Albogdady logo" width="176" height="176" fetchpriority="high" decoding="async">
+          </span>
+        </div>
+        <h1>Omar Albogdady</h1>
+        <p class="hero-tagline">Hey! I'm Omar, a person that likes to make and learn things!</p>
+        <div class="hero-actions">
+          <a class="btn-primary icon-btn" href="https://x.com/IntriguingMango" target="_blank" rel="noopener noreferrer" aria-label="X">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2H21.5l-7.5 8.57L22.5 22h-6.828l-5.34-6.98L4.2 22H.94l8.02-9.17L1 2h6.99l4.83 6.38L18.244 2Zm-1.2 18h1.86L7.03 4H5.06l11.984 16Z"/></svg>
+          </a>
+          <a class="btn-primary icon-btn" href="https://github.com/omaralbogdady" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          </a>
+          <a class="btn-primary hero-cta" href="https://omar-albogdady.itch.io/" target="_blank" rel="noopener noreferrer">Play with me!</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="reveal about-section" id="about" aria-labelledby="about-title">
+      <div class="about-panel">
+        <div class="about-decor" aria-hidden="true">
+          <svg viewBox="0 0 960 560" preserveAspectRatio="xMidYMid slice" focusable="false">
+            <defs>
+              <radialGradient id="about-bubble-blue" cx="32%" cy="28%" r="78%">
+                <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
+                <stop offset=".36" stop-color="#b2edff" stop-opacity=".72"/>
+                <stop offset="1" stop-color="#258fc3" stop-opacity=".42"/>
+              </radialGradient>
+              <radialGradient id="about-bubble-green" cx="32%" cy="28%" r="78%">
+                <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
+                <stop offset=".4" stop-color="#c6f5d9" stop-opacity=".72"/>
+                <stop offset="1" stop-color="#38a98a" stop-opacity=".38"/>
+              </radialGradient>
+              <linearGradient id="about-leaf" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#c9f7db"/>
+                <stop offset="1" stop-color="#3fb594"/>
+              </linearGradient>
+            </defs>
+            <g opacity=".8">
+              <circle cx="812" cy="156" r="22" fill="url(#about-bubble-green)"/>
+              <circle cx="70" cy="430" r="48" fill="url(#about-bubble-green)"/>
+              <ellipse cx="56" cy="414" rx="15" ry="8" fill="#ffffff" opacity=".55" transform="rotate(-25 56 414)"/>
+              <circle cx="132" cy="488" r="14" fill="url(#about-bubble-blue)"/>
+            </g>
+            <g opacity=".42">
+              <path d="M704 474c26-96 90-157 190-178-2 106-65 176-190 178Z" fill="url(#about-leaf)"/>
+              <path d="M704 474c62-62 116-109 176-164" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+              <path d="M754 432c-2-26-2-48 4-70M792 400c6-22 16-41 30-56M742 440c22-6 42-8 62-6M782 407c20-1 39 4 56 14" fill="none" stroke="#218a72" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
+            </g>
+            <!-- <g fill="none" stroke="#1b7ea6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".28">
+              <path d="M0 128h78l26 26h72l20-20h54"/>
+              <path d="M0 180h44l24-24h52"/>
+            </g> -->
+            <g fill="#1b7ea6" opacity=".32">
+              <circle cx="250" cy="134" r="4"/>
+              <circle cx="122" cy="180" r="4"/>
+              <circle cx="100" cy="128" r="4"/>
+            </g>
+            <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".55">
+              <path d="M32 540c64-18 122-18 178 0s114 18 178 0"/>
+              <path d="M44 556c58-14 110-14 160 0s104 14 160 0"/>
+            </g>
+          </svg>
+        </div>
+        <h2 class="section-title about-title" id="about-title">About me</h2>
+        <div class="about-grid">
+          <div class="about-story">
+            <p class="about-lead">Hi, I’m Omar Albogdady, a student based in Dubai who likes making and learning things.</p>
+            <p>I build games and small interactive projects, and I enjoy turning an idea into something people can actually play or use. I have worked with GDevelop, Unity, GameMaker, and Godot, and I also code in Python.</p>
+            <p>Recently, I have been exploring how machine learning and sustainability can work together. I’m especially interested in a future where nature and technology grow together, and I want to keep building projects that move toward that future.</p>
+            <div class="about-actions">
+              <a class="btn-primary about-btn" href="#projects">See my projects</a>
+              <a class="btn-primary about-btn about-btn--accent" href="https://omar-albogdady.itch.io/" target="_blank" rel="noopener noreferrer">Play my games</a>
+            </div>
+          </div>
+          <aside class="about-aside" aria-label="Current focus and skills">
+            <div class="about-card">
+              <h3>Currently exploring</h3>
+              <ul class="about-list">
+                <li>Machine learning with Python</li>
+                <li>Sustainability and clean-energy ideas</li>
+                <li>Creative technology and 3D design</li>
+              </ul>
+            </div>
+            <div class="about-card">
+              <h3>Skills &amp; tools</h3>
+              <ul class="chip-list" aria-label="Skills and tools">
+                <li class="chip">Python</li>
+                <li class="chip">GDevelop</li>
+                <li class="chip">Unity</li>
+                <li class="chip">GameMaker</li>
+                <li class="chip">Godot</li>
+                <li class="chip">Game development</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="reveal projects-wrap" id="projects" aria-labelledby="projects-title">
+      <div class="projects-bleed">
+        <h2 class="section-title" id="projects-title">My Projects</h2>
+        <div class="projects-viewport" id="projects-viewport">
+          <div class="project-slide">
+            <a class="link-card" href="https://github.com/omaralbogdady/calculator_game" target="_blank" rel="noopener noreferrer">
+              <div class="card-image-frame"><div class="card-image-aspect"><img src="assets/projects/cover-01.png" alt="" loading="eager" decoding="async" draggable="false"></div></div>
+              <div class="card-body">
+                <span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+                <div class="card-content">
+                  <div class="card-meta"><span class="card-icon"><img src="assets/icons/icon-01.png" alt="" width="20" height="20" loading="eager" decoding="async"></span><span class="card-domain">github.com</span></div>
+                  <h3>Calculator Game</h3>
+                  <p class="card-desc">A calculator with a secret...</p>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="project-slide">
+            <a class="link-card" href="https://omar-albogdady.itch.io/human-resources" target="_blank" rel="noopener noreferrer">
+              <div class="card-image-frame"><div class="card-image-aspect"><img src="assets/projects/cover-02.jpg" alt="" loading="eager" decoding="async" draggable="false"></div></div>
+              <div class="card-body">
+                <span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+                <div class="card-content">
+                  <div class="card-meta"><span class="card-icon"><img src="assets/icons/icon-02.jpg" alt="" width="20" height="20" loading="eager" decoding="async"></span><span class="card-domain">omar-albogdady.itch.io</span></div>
+                  <h3>&quot;Human&quot; Resources by Omar Albogdady</h3>
+                  <p class="card-desc">Work as an HR employee, hiring new employees.</p>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="project-slide">
+            <a class="link-card" href="https://omar-albogdady.itch.io/obi-tut-kenobi" target="_blank" rel="noopener noreferrer">
+              <div class="card-image-frame"><div class="card-image-aspect"><img src="assets/projects/cover-03.png" alt="" loading="eager" decoding="async" draggable="false"></div></div>
+              <div class="card-body">
+                <span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+                <div class="card-content">
+                  <div class="card-meta"><span class="card-icon"><img src="assets/icons/icon-03.png" alt="" width="20" height="20" loading="eager" decoding="async"></span><span class="card-domain">omar-albogdady.itch.io</span></div>
+                  <h3>Obi-Tut Kenobi by Omar Albogdady</h3>
+                  <p class="card-desc">A long time ago, in a tomb far, far away... You sort the proper organs into the proper canopic jars.</p>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="project-slide">
+            <a class="link-card" href="https://omar-albogdady.itch.io/voltage-rush" target="_blank" rel="noopener noreferrer">
+              <div class="card-image-frame"><div class="card-image-aspect"><img src="assets/projects/cover-04.png" alt="" loading="lazy" decoding="async" draggable="false"></div></div>
+              <div class="card-body">
+                <span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+                <div class="card-content">
+                  <div class="card-meta"><span class="card-icon"><img src="assets/icons/icon-04.png" alt="" width="20" height="20" loading="lazy" decoding="async"></span><span class="card-domain">omar-albogdady.itch.io</span></div>
+                  <h3>Voltage Rush by Omar Albogdady</h3>
+                  <p class="card-desc">Escape the Facility as quick as possible, jumping increases your speed, at the cost of your battery.</p>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="project-slide">
+            <a class="link-card" href="https://omar-albogdady.itch.io/virus-breakout" target="_blank" rel="noopener noreferrer">
+              <div class="card-image-frame"><div class="card-image-aspect"><img src="assets/projects/cover-05.png" alt="" loading="lazy" decoding="async" draggable="false"></div></div>
+              <div class="card-body">
+                <span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+                <div class="card-content">
+                  <div class="card-meta"><span class="card-icon"><img src="assets/icons/icon-05.png" alt="" width="20" height="20" loading="lazy" decoding="async"></span><span class="card-domain">omar-albogdady.itch.io</span></div>
+                  <h3>Virus Breakout by Omar Albogdady</h3>
+                  <p class="card-desc">A virus tries to infect a computer before being reset.</p>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="project-slide">
+            <a class="link-card" href="https://omar-albogdady.itch.io/the-depths-below" target="_blank" rel="noopener noreferrer">
+              <div class="card-image-frame"><div class="card-image-aspect"><img src="assets/projects/cover-06.jpg" alt="" loading="lazy" decoding="async" draggable="false"></div></div>
+              <div class="card-body">
+                <span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+                <div class="card-content">
+                  <div class="card-meta"><span class="card-icon"><img src="assets/icons/icon-06.jpg" alt="" width="20" height="20" loading="lazy" decoding="async"></span><span class="card-domain">omar-albogdady.itch.io</span></div>
+                  <h3>The Depths Below by Omar Albogdady</h3>
+                  <p class="card-desc">A game about surviving an increasingly narrower tunnel.</p>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="project-slide">
+            <a class="link-card" href="https://omar-albogdady.itch.io/sunda-pursuit" target="_blank" rel="noopener noreferrer">
+              <div class="card-image-frame"><div class="card-image-aspect"><img src="assets/projects/cover-07.png" alt="" loading="lazy" decoding="async" draggable="false"></div></div>
+              <div class="card-body">
+                <span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+                <div class="card-content">
+                  <div class="card-meta"><span class="card-icon"><img src="assets/icons/icon-07.png" alt="" width="20" height="20" loading="lazy" decoding="async"></span><span class="card-domain">omar-albogdady.itch.io</span></div>
+                  <h3>Sunda Pursuit by Omar Albogdady</h3>
+                  <p class="card-desc">A School Project</p>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="project-slide">
+            <a class="link-card" href="https://omar-albogdady.itch.io/fight-or-flight" target="_blank" rel="noopener noreferrer">
+              <div class="card-image-frame"><div class="card-image-aspect"><img src="assets/projects/cover-08.gif" alt="" loading="lazy" decoding="async" draggable="false"></div></div>
+              <div class="card-body">
+                <span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+                <div class="card-content">
+                  <div class="card-meta"><span class="card-icon"><img src="assets/icons/icon-08.png" alt="" width="20" height="20" loading="lazy" decoding="async"></span><span class="card-domain">omar-albogdady.itch.io</span></div>
+                  <h3>Fight Or Flight by Omar Albogdady</h3>
+                  <p class="card-desc">a Short arcade-style game of collecting orbs, and dodging planes</p>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="project-slide">
+            <a class="link-card" href="https://omar-albogdady.itch.io/cyber-odyssey-trials" target="_blank" rel="noopener noreferrer">
+              <div class="card-image-frame"><div class="card-image-aspect"><img src="assets/projects/cover-09.png" alt="" loading="lazy" decoding="async" draggable="false"></div></div>
+              <div class="card-body">
+                <span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+                <div class="card-content">
+                  <div class="card-meta"><span class="card-icon"><img src="assets/icons/icon-09.png" alt="" width="20" height="20" loading="lazy" decoding="async"></span><span class="card-domain">omar-albogdady.itch.io</span></div>
+                  <h3>Cyber Odyssey: Trials by Omar Albogdady</h3>
+                  <p class="card-desc">A game For the Gdevelop Big Game jam</p>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="project-slide">
+            <a class="link-card" href="https://omar-albogdady.itch.io/the-gods-resolution" target="_blank" rel="noopener noreferrer">
+              <div class="card-image-frame"><div class="card-image-aspect"><img src="assets/projects/cover-10.gif" alt="" loading="lazy" decoding="async" draggable="false"></div></div>
+              <div class="card-body">
+                <span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+                <div class="card-content">
+                  <div class="card-meta"><span class="card-icon"><img src="assets/icons/icon-10.png" alt="" width="20" height="20" loading="lazy" decoding="async"></span><span class="card-domain">omar-albogdady.itch.io</span></div>
+                  <h3>The God&#39;s Resolution by Omar Albogdady</h3>
+                  <p class="card-desc">Made for the GMTK/Mini Game jam</p>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="project-slide">
+            <a class="link-card" href="https://omar-albogdady.itch.io/guided-pathfinders-surviving-peril" target="_blank" rel="noopener noreferrer">
+              <div class="card-image-frame"><div class="card-image-aspect"><img src="assets/projects/cover-11.png" alt="" loading="lazy" decoding="async" draggable="false"></div></div>
+              <div class="card-body">
+                <span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+                <div class="card-content">
+                  <div class="card-meta"><span class="card-icon"><img src="assets/icons/icon-11.png" alt="" width="20" height="20" loading="lazy" decoding="async"></span><span class="card-domain">omar-albogdady.itch.io</span></div>
+                  <h3>Guided Pathfinders: Surviving Peril by Omar Albogdady</h3>
+                  <p class="card-desc">Made for the Fireside Jam 2023</p>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="project-slide">
+            <a class="link-card" href="https://omar-albogdady.itch.io/httpsliluoiogames6f62f688-cb86-4aa6-b484-75265d76a3e6" target="_blank" rel="noopener noreferrer">
+              <div class="card-image-frame"><div class="card-image-aspect"><img src="assets/projects/cover-12.gif" alt="" loading="lazy" decoding="async" draggable="false"></div></div>
+              <div class="card-body">
+                <span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+                <div class="card-content">
+                  <div class="card-meta"><span class="card-icon"><img src="assets/icons/icon-12.png" alt="" width="20" height="20" loading="lazy" decoding="async"></span><span class="card-domain">omar-albogdady.itch.io</span></div>
+                  <h3>Twine &amp; Swerve by Omar Albogdady</h3>
+                  <p class="card-desc">An Endless game, made for the Gdevelop game jam #3</p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="slider-controls" aria-label="Project slider controls">
+          <button class="slider-arrow" id="projects-prev" type="button" aria-label="Previous link" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <div class="pager" id="projects-pager" role="group" aria-label="link pages"></div>
+          <button class="slider-arrow" id="projects-next" type="button" aria-label="Next link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="reveal" aria-labelledby="stats-title">
+      <h2 class="section-title" id="stats-title">By the numbers</h2>
+      <div class="stats-grid">
+        <div class="stat-card-wrap">
+          <div class="stat-card">
+            <p class="stat-number">10+</p>
+            <div class="stat-body">
+              <h3 class="stat-title">Projects shipped</h3>
+              <p class="stat-text">School projects, Game jams, and more.</p>
+            </div>
+          </div>
+        </div>
+        <div class="stat-card-wrap">
+          <div class="stat-card">
+            <p class="stat-number">4</p>
+            <div class="stat-body">
+              <h3 class="stat-title">Game engines</h3>
+              <p class="stat-text">I made games with Gdevelop, Unity, Gamemaker, and Godot</p>
+            </div>
+          </div>
+        </div>
+        <div class="stat-card-wrap">
+          <div class="stat-card">
+            <p class="stat-number">18+</p>
+            <div class="stat-body">
+              <h3 class="stat-title">Accomplishments</h3>
+              <p class="stat-text">I've earned awards from various institutions for various fields.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="reveal" id="achievements" aria-labelledby="achievements-title">
+      <h2 class="section-title" id="achievements-title">Achievements</h2>
+      <div class="gallery-grid" id="gallery-grid"></div>
+      <noscript><p class="gallery-noscript">Please enable JavaScript to see the achievements gallery.</p></noscript>
+    </section>
+
+    <!-- Closing line -->
+    <section class="reveal" aria-label="Closing note">
+      <div class="more-text">And many more to come...</div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <span class="site-avatar footer-avatar">
+        <img src="assets/logo.png" alt="" width="48" height="48" loading="lazy" decoding="async">
+      </span>
+      <div class="footer-copy">
+        <p class="footer-name">Omar Albogdady</p>
+        <p class="footer-tagline">Hey! I'm Omar, a person that likes to make and learn things!</p>
+      </div>
+      <p class="footer-legal">© 2026 Omar Albogdady. All rights reserved.</p>
+    </footer>
+  </main>
+
+  <!-- Mini header shown after scrolling past the hero -->
+  <header class="mini-header" id="mini-header" aria-label="Quick navigation" aria-hidden="true" inert>
+    <div class="mini-header-inner">
+      <div class="mini-pill">
+        <img class="mini-avatar" src="assets/logo.png" alt="Omar Albogdady" width="40" height="40" decoding="async">
+        <span class="mini-name">Omar Albogdady</span>
+        <div class="mini-nav">
+          <a class="mini-link" href="#about">About</a>
+          <a class="mini-link" href="#projects">Projects</a>
+          <a class="mini-link" href="#achievements">Achievements</a>
+          <a class="mini-icon-btn" href="https://x.com/IntriguingMango" target="_blank" rel="noopener noreferrer" aria-label="X">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2H21.5l-7.5 8.57L22.5 22h-6.828l-5.34-6.98L4.2 22H.94l8.02-9.17L1 2h6.99l4.83 6.38L18.244 2Zm-1.2 18h1.86L7.03 4H5.06l11.984 16Z"/></svg>
+          </a>
+          <a class="mini-icon-btn" href="https://github.com/omaralbogdady" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          </a>
+          <a class="mini-cta" href="https://omar-albogdady.itch.io/" target="_blank" rel="noopener noreferrer">Play with me!</a>
+        </div>
+        <button class="mini-menu-toggle" id="mini-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mini-menu">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div class="mini-menu" id="mini-menu" hidden>
+        <a class="mini-menu-cta" href="https://omar-albogdady.itch.io/" target="_blank" rel="noopener noreferrer">Play with me!</a>
+        <nav class="mini-menu-nav" aria-label="Page sections">
+          <a class="mini-menu-link" href="#about">About</a>
+          <a class="mini-menu-link" href="#projects">Projects</a>
+          <a class="mini-menu-link" href="#achievements">Achievements</a>
+        </nav>
+        <div class="mini-menu-socials">
+          <a href="https://x.com/IntriguingMango" target="_blank" rel="noopener noreferrer" aria-label="X">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2H21.5l-7.5 8.57L22.5 22h-6.828l-5.34-6.98L4.2 22H.94l8.02-9.17L1 2h6.99l4.83 6.38L18.244 2Zm-1.2 18h1.86L7.03 4H5.06l11.984 16Z"/></svg>
+          </a>
+          <a href="https://github.com/omaralbogdady" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Gallery lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Achievements gallery" hidden>
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <div class="lightbox-stage" id="lightbox-stage">
+        <img id="lightbox-img" alt="" draggable="false">
+      </div>
+      <figcaption class="lightbox-caption" id="lightbox-caption" aria-live="polite">
+        <p class="lightbox-count" id="lightbox-count"></p>
+        <h2 class="lightbox-title" id="lightbox-title"></h2>
+        <p class="lightbox-meta" id="lightbox-meta" hidden></p>
+        <p class="lightbox-desc" id="lightbox-desc" hidden></p>
+      </figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <div class="pager lightbox-pager" id="lightbox-pager" role="group" aria-label="image pages"></div>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Next image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

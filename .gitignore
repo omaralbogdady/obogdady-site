@@ -1,0 +1,13 @@
+# Tool / local-only folders
+/freebuff-sites-build/
+/.cloud-attachments/
+/.freebuff/
+
+# Private files
+/Academic records/
+
+# Build artifacts
+/obogdady-site.zip
+
+# OS files
+.DS_Store
