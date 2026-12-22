@@ -11,6 +11,15 @@
      description as "" when there is nothing to show. */
   var ACHIEVEMENTS = [
     {
+        src: "assets/achievements/achievement-20.png",
+        width: 2953,
+        height: 2090,
+        title: "One Million Prompters Certificate",
+        date: "December 21, 2026",
+        description: "Omar Completed the 1 Million Prompters AI training program (dub.ai).",
+        alt: "Omar Completed the 1 Million Prompters AI training program (dub.ai)."
+    },
+    {
       src: "assets/achievements/achievement-01.webp",
       width: 1200,
       height: 740,
@@ -33,7 +42,7 @@
       width: 1200,
       height: 927,
       title: "CS50 Certificate: Introduction to Programming with Python",
-      date: "2026",
+      date: "August 24, 2026",
       description: "Completed CS50P, including nine problem sets and one final project.",
       alt: "CS50 certificate congratulating Omar Albogdady on completing CS50's Introduction to Programming with Python, including nine problem sets and one final project, dated 2026."
     },
@@ -42,7 +51,7 @@
       width: 1200,
       height: 851,
       title: "Certificate of Appreciation",
-      date: "01-06-2026",
+      date: "June 1, 2026",
       description: "Recognized by The International School of Choueifat - Dubai for supporting fellow students with their academic goals.",
       alt: "Certificate of Appreciation from The International School of Choueifat - Dubai presented to Omar Al Bogdady of class 8F, dated 01-06-2026."
     },
@@ -51,9 +60,9 @@
       width: 1200,
       height: 1600,
       title: "Grade 9 Product Design display",
-      date: "",
-      description: "Photo at a product design display with project drawings and 3D-printed models.",
-      alt: "Omar standing in front of a school product design display with project drawings and 3D-printed models."
+      date: "May 21, 2026",
+      description: "Omar standing next to his 3D-printed desk organizer project at his school's design exhibition.",
+      alt: "Omar standing next to his 3D-printed desk organizer project at his school's design exhibition."
     },
     {
       src: "assets/achievements/achievement-06.webp",
@@ -78,7 +87,7 @@
       width: 1200,
       height: 854,
       title: "Young Mechatronics Master",
-      date: "11-07-2025",
+      date: "Jully 7, 2025",
       description: "Received a BrightCHAMPS Certificate of Achievement for completing the course.",
       alt: "BrightCHAMPS Certificate of Achievement presented to Omar for completing the Young Mechatronics Master course, dated 11-07-2025."
     },
@@ -87,9 +96,9 @@
       width: 1035,
       height: 600,
       title: "Certificate presentation at Qatar Academy",
-      date: "",
-      description: "Omar holding a certificate and folder with two adults at a Qatar Academy event.",
-      alt: "Omar holding a certificate and a blue folder beside two adults at a Qatar Academy certificate presentation."
+      date: "2025",
+      description: "Omar received a certificate and two trophies at a Qatar Academy Doha event.",
+      alt: "Omar received a certificate and two trophies at a Qatar Academy Doha event."
     },
     {
       src: "assets/achievements/achievement-10.webp",
@@ -104,7 +113,7 @@
       src: "assets/achievements/achievement-11.webp",
       width: 1200,
       height: 740,
-      title: "Intro to Programming",
+      title: "Intro to Programming Certificate",
       date: "December 2, 2025",
       description: "Completed Kaggle's Intro to Programming course.",
       alt: "Kaggle Certificate of Completion for Omar Albogdady for the Intro to Programming course, dated December 2, 2025."
@@ -114,7 +123,7 @@
       width: 960,
       height: 1280,
       title: "World Mathematics Team Championship Qatar 2024",
-      date: "2024",
+      date: "November 28, 2024",
       description: "Photo with his medal, certificate, and trophy at the championship.",
       alt: "Omar wearing a medal and holding a certificate and a Top Team trophy in front of a 2024 World Mathematics Team Championship Qatar backdrop."
     },
@@ -123,7 +132,7 @@
       width: 1200,
       height: 1600,
       title: "QCPC event",
-      date: "",
+      date: "September 27, 2024",
       description: "Omar at a QCPC event, wearing the event shirt and badge.",
       alt: "Omar standing in front of a QCPC backdrop, wearing a QCPC shirt and event badge."
     },
@@ -132,7 +141,7 @@
       width: 1200,
       height: 849,
       title: "Your Future in Green Jobs",
-      date: "",
+      date: "October 2026",
       description: "Completed the 'Your Future in Green Jobs' online course, awarded by the Ban Ki-moon Centre for Global Citizens and partners.",
       alt: "Certificate of Completion awarded to Omar Albogdady for completing the Your Future in Green Jobs online course, from the Ban Ki-moon Centre for Global Citizens and partners."
     },
@@ -141,7 +150,7 @@
       width: 1200,
       height: 848,
       title: "Dubai Hackathon — Certificate of Participation",
-      date: "",
+      date: "November 2026",
       description: "Participated in the Dubai Hackathon with the OpenSabis team.",
       alt: "Hackathon UAE certificate of participation for Omar Albogdady for taking part in the Dubai Hackathon with the OpenSabis team."
     },
@@ -150,7 +159,7 @@
       width: 1200,
       height: 902,
       title: "UAE Hackathon 2026 — Certificate of Appreciation",
-      date: "2026",
+      date: "November 2026",
       description: "Recognized by TDRA for valuable participation in the UAE Hackathon 2026.",
       alt: "TDRA Certificate of Appreciation for Omar Albogdady for valuable participation in the UAE Hackathon 2026."
     },
@@ -160,27 +169,27 @@
       height: 1280,
       title: "QF Schools Jr. Botball Competition — Winner 2023",
       date: "2023",
-      description: "Photo with the winner trophy at QF Schools STEM Day 2023.",
-      alt: "Omar holding a glass trophy reading QF Schools Jr. Botball Competition Winner 2023, standing next to a woman at QF Schools STEM Day 2023."
+      description: "Omar won a trophy at the QF Schools STEM Day 2023.",
+      alt: "Omar won a trophy at the QF Schools STEM Day 2023."
     },
     {
       src: "assets/achievements/achievement-18.jpeg",
       width: 1200,
       height: 675,
       title: "QCPC — High school teams",
-      date: "",
-      description: "High school teams gathered on stage at QCPC, beneath a screen listing the teams.",
-      alt: "High school teams standing on stage at a QCPC event beneath a screen listing team names and showing the QCPC and ACPC logos."
+      date: "September 28, 2024",
+      description: "Omar and his teammate won 5th place at QCPC (Qatar Collegiate Programming Contest.",
+      alt: "Omar and his teammate won 5th place at QCPC (Qatar Collegiate Programming Contest."
     },
     {
       src: "assets/achievements/achievement-19.webp",
       width: 1152,
       height: 2048,
       title: "QCPC — Team Optical Sparks",
-      date: "",
-      description: "Omar and a teammate on a computer at QCPC, at the Optical Sparks team table.",
-      alt: "Omar and a teammate at a computer during QCPC, with a sign on their table reading Optical Sparks and Team 28."
-    }
+      date: "September 28, 2024",
+      description: "Omar and a teammate competing at QCPC (Qatar Collegiate Programming Contest), at the Optical Sparks team table.",
+      alt: "Omar and a teammate competing at QCPC (Qatar Collegiate Programming Contest), at the Optical Sparks team table."
+    },
   ];
 
   /* ---------- Scroll reveals ---------- */
