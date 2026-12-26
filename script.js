@@ -269,9 +269,9 @@
   var activeProject = 0;
   var manualScroll = false;
 
-  projectButtons = buildPager(projectPager, slides.length, function (index) {
+  projectButtons = projectPager ? buildPager(projectPager, slides.length, function (index) {
     goToProject(index);
-  });
+  }) : [];
 
   function updateProjectControls() {
     var visible = 6;
@@ -283,8 +283,8 @@
       visible: visible,
       label: "link"
     });
-    prevButton.disabled = activeProject === 0;
-    nextButton.disabled = activeProject === slides.length - 1;
+    if (prevButton) prevButton.disabled = activeProject === 0;
+    if (nextButton) nextButton.disabled = activeProject === slides.length - 1;
   }
 
   function projectTarget(index) {
@@ -307,15 +307,15 @@
     });
   }
 
-  prevButton.addEventListener("click", function () { goToProject(activeProject - 1); });
-  nextButton.addEventListener("click", function () { goToProject(activeProject + 1); });
+  if (prevButton) prevButton.addEventListener("click", function () { goToProject(activeProject - 1); });
+  if (nextButton) nextButton.addEventListener("click", function () { goToProject(activeProject + 1); });
 
-  ["pointerdown", "touchstart", "wheel"].forEach(function (type) {
+  if (viewport) ["pointerdown", "touchstart", "wheel"].forEach(function (type) {
     viewport.addEventListener(type, function () { manualScroll = true; }, { passive: true });
   });
 
   var scrollTimer = 0;
-  viewport.addEventListener("scroll", function () {
+  if (viewport) viewport.addEventListener("scroll", function () {
     clearTimeout(scrollTimer);
     scrollTimer = setTimeout(function () {
       if (!manualScroll) return;
@@ -357,7 +357,13 @@
   var lightboxOpen = false;
   var lightboxCloseTimer = 0;
   var lastLightboxFocus = null;
-  var lightboxFigures = ACHIEVEMENTS;
+
+  /* The grid shows only the first N items when data-limit is set (home page).
+     The all-achievements page has no data-limit, so it shows every item. */
+  var galleryGrid = $("#gallery-grid");
+  var galleryLimit = parseInt(galleryGrid && galleryGrid.getAttribute("data-limit"), 10);
+  var galleryItems = galleryLimit > 0 ? ACHIEVEMENTS.slice(0, galleryLimit) : ACHIEVEMENTS;
+  var lightboxFigures = galleryItems;
 
   lightboxButtons = buildPager(lightboxPager, 6, function (slot) {
     var start = lightboxWindowStart();
@@ -409,7 +415,7 @@
     lightboxOpen = true;
     document.body.classList.add("no-scroll");
     requestAnimationFrame(function () { lightbox.classList.add("is-open"); });
-    if (miniHeader.classList.contains("is-visible")) {
+    if (miniHeader && miniHeader.classList.contains("is-visible")) {
       miniHeader.classList.remove("is-visible");
       miniHeader.setAttribute("aria-hidden", "true");
       miniHeader.inert = true;
@@ -451,12 +457,10 @@
   });
 
   /* ---------- Achievement gallery ---------- */
-  var galleryGrid = $("#gallery-grid");
-
   function renderAchievements() {
     if (!galleryGrid) return;
     var fragment = document.createDocumentFragment();
-    ACHIEVEMENTS.forEach(function (item, index) {
+    galleryItems.forEach(function (item, index) {
       var figure = document.createElement("figure");
       figure.className = "gallery-item";
 
@@ -518,7 +522,7 @@
   var miniFrame = 0;
 
   function updateMiniHeader() {
-    if (!hero) return;
+    if (!hero || !miniHeader) return;
     var threshold = hero.offsetTop + hero.offsetHeight - 80;
     var shouldShow = window.scrollY > threshold && !lightboxOpen;
     miniHeader.classList.toggle("is-visible", shouldShow);
@@ -536,21 +540,22 @@
 
   function closeMiniMenu() {
     miniMenuOpen = false;
+    if (!miniMenu || !miniMenuToggle) return;
     miniMenu.hidden = true;
     miniMenuToggle.setAttribute("aria-expanded", "false");
     miniMenuToggle.setAttribute("aria-label", "Open menu");
   }
 
-  miniMenuToggle.addEventListener("click", function () {
+  if (miniMenuToggle) miniMenuToggle.addEventListener("click", function () {
     if (miniMenuOpen) closeMiniMenu();
     else openMiniMenu();
   });
 
   document.addEventListener("click", function (event) {
-    if (miniMenuOpen && !miniHeader.contains(event.target)) closeMiniMenu();
+    if (miniMenuOpen && miniHeader && !miniHeader.contains(event.target)) closeMiniMenu();
   });
 
-  $$("a", miniMenu).forEach(function (link) {
+  if (miniMenu) $$("a", miniMenu).forEach(function (link) {
     link.addEventListener("click", closeMiniMenu);
   });
 

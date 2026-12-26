@@ -760,6 +760,30 @@ button { font: inherit; color: inherit; }
   overflow-wrap: anywhere;
 }
 
+/* ---------- Show all link and all-achievements page ---------- */
+.gallery-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+.gallery-more-link {
+  height: 48px;
+  padding: 0 22px;
+}
+.all-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 0 4px;
+}
+.all-back {
+  height: 44px;
+  padding: 0 18px;
+  gap: .4rem;
+}
+.all-back svg { width: 16px; height: 16px; flex-shrink: 0; }
+
 /* ---------- Closing line ---------- */
 .more-text {
   font-family: var(--font-display);
