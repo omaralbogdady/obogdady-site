@@ -7,17 +7,18 @@
 
   /* ---------- Achievement data (edit captions and images here) ----------
      Each entry shows in the grid and in the lightbox, in this order.
-     Verified details come from the images themselves. Leave date or
-     description as "" when there is nothing to show. */
+     Keep entries sorted newest first by date. Verified details come from
+     the images themselves. Leave date or description as "" when there is
+     nothing to show. */
   var ACHIEVEMENTS = [
     {
-        src: "assets/achievements/achievement-20.png",
-        width: 2953,
-        height: 2090,
-        title: "One Million Prompters Certificate",
-        date: "December 21, 2026",
-        description: "Omar Completed the 1 Million Prompters AI training program (dub.ai).",
-        alt: "Omar Completed the 1 Million Prompters AI training program (dub.ai)."
+      src: "assets/achievements/achievement-20.png",
+      width: 2953,
+      height: 2090,
+      title: "One Million Prompters Certificate",
+      date: "December 21, 2026",
+      description: "Omar completed the 1 Million Prompters AI training program (dub.ai).",
+      alt: "Omar completed the 1 Million Prompters AI training program (dub.ai)."
     },
     {
       src: "assets/achievements/achievement-01.webp",
@@ -27,6 +28,33 @@
       date: "December 13, 2026",
       description: "Completed Kaggle's Intro to Machine Learning course.",
       alt: "Kaggle Certificate of Completion for Omar Albogdady for the Intro to Machine Learning course, dated December 13, 2026."
+    },
+    {
+      src: "assets/achievements/achievement-15.png",
+      width: 1200,
+      height: 848,
+      title: "Dubai Hackathon — Certificate of Participation",
+      date: "November 2026",
+      description: "Participated in the Dubai Hackathon with the OpenSabis team.",
+      alt: "Hackathon UAE certificate of participation for Omar Albogdady for taking part in the Dubai Hackathon with the OpenSabis team."
+    },
+    {
+      src: "assets/achievements/achievement-16.webp",
+      width: 1200,
+      height: 902,
+      title: "UAE Hackathon 2026 — Certificate of Appreciation",
+      date: "November 2026",
+      description: "Recognized by TDRA for valuable participation in the UAE Hackathon 2026.",
+      alt: "TDRA Certificate of Appreciation for Omar Albogdady for valuable participation in the UAE Hackathon 2026."
+    },
+    {
+      src: "assets/achievements/achievement-14.webp",
+      width: 1200,
+      height: 849,
+      title: "Your Future in Green Jobs",
+      date: "October 2026",
+      description: "Completed the 'Your Future in Green Jobs' online course, awarded by the Ban Ki-moon Centre for Global Citizens and partners.",
+      alt: "Certificate of Completion awarded to Omar Albogdady for completing the Your Future in Green Jobs online course, from the Ban Ki-moon Centre for Global Citizens and partners."
     },
     {
       src: "assets/achievements/achievement-02.png",
@@ -83,11 +111,20 @@
       alt: "Kaggle Certificate of Completion for Omar Albogdady for the Python course, dated December 10, 2025."
     },
     {
+      src: "assets/achievements/achievement-11.webp",
+      width: 1200,
+      height: 740,
+      title: "Intro to Programming Certificate",
+      date: "December 2, 2025",
+      description: "Completed Kaggle's Intro to Programming course.",
+      alt: "Kaggle Certificate of Completion for Omar Albogdady for the Intro to Programming course, dated December 2, 2025."
+    },
+    {
       src: "assets/achievements/achievement-08.webp",
       width: 1200,
       height: 854,
       title: "Young Mechatronics Master",
-      date: "Jully 7, 2025",
+      date: "July 7, 2025",
       description: "Received a BrightCHAMPS Certificate of Achievement for completing the course.",
       alt: "BrightCHAMPS Certificate of Achievement presented to Omar for completing the Young Mechatronics Master course, dated 11-07-2025."
     },
@@ -101,24 +138,6 @@
       alt: "Omar received a certificate and two trophies at a Qatar Academy Doha event."
     },
     {
-      src: "assets/achievements/achievement-10.webp",
-      width: 1200,
-      height: 1600,
-      title: "World Mathematics Team Championship Qatar 2024 — Top Team",
-      date: "2024",
-      description: "Received the Top Team trophy at the World Mathematics Team Championship Qatar.",
-      alt: "Glass trophy on a white cushion reading Top Team and World Mathematics Team Championship Qatar 2024, with the Qatar Foundation logo."
-    },
-    {
-      src: "assets/achievements/achievement-11.webp",
-      width: 1200,
-      height: 740,
-      title: "Intro to Programming Certificate",
-      date: "December 2, 2025",
-      description: "Completed Kaggle's Intro to Programming course.",
-      alt: "Kaggle Certificate of Completion for Omar Albogdady for the Intro to Programming course, dated December 2, 2025."
-    },
-    {
       src: "assets/achievements/achievement-12.jpg",
       width: 960,
       height: 1280,
@@ -126,6 +145,24 @@
       date: "November 28, 2024",
       description: "Photo with his medal, certificate, and trophy at the championship.",
       alt: "Omar wearing a medal and holding a certificate and a Top Team trophy in front of a 2024 World Mathematics Team Championship Qatar backdrop."
+    },
+    {
+      src: "assets/achievements/achievement-18.jpeg",
+      width: 1200,
+      height: 675,
+      title: "QCPC — High school teams",
+      date: "September 28, 2024",
+      description: "Omar and his teammate won 5th place at QCPC (Qatar Collegiate Programming Contest).",
+      alt: "Omar and his teammate won 5th place at QCPC (Qatar Collegiate Programming Contest)."
+    },
+    {
+      src: "assets/achievements/achievement-19.webp",
+      width: 1152,
+      height: 2048,
+      title: "QCPC — Team Optical Sparks",
+      date: "September 28, 2024",
+      description: "Omar and a teammate competing at QCPC (Qatar Collegiate Programming Contest), at the Optical Sparks team table.",
+      alt: "Omar and a teammate competing at QCPC (Qatar Collegiate Programming Contest), at the Optical Sparks team table."
     },
     {
       src: "assets/achievements/achievement-13.jpeg",
@@ -137,31 +174,13 @@
       alt: "Omar standing in front of a QCPC backdrop, wearing a QCPC shirt and event badge."
     },
     {
-      src: "assets/achievements/achievement-14.webp",
+      src: "assets/achievements/achievement-10.webp",
       width: 1200,
-      height: 849,
-      title: "Your Future in Green Jobs",
-      date: "October 2026",
-      description: "Completed the 'Your Future in Green Jobs' online course, awarded by the Ban Ki-moon Centre for Global Citizens and partners.",
-      alt: "Certificate of Completion awarded to Omar Albogdady for completing the Your Future in Green Jobs online course, from the Ban Ki-moon Centre for Global Citizens and partners."
-    },
-    {
-      src: "assets/achievements/achievement-15.png",
-      width: 1200,
-      height: 848,
-      title: "Dubai Hackathon — Certificate of Participation",
-      date: "November 2026",
-      description: "Participated in the Dubai Hackathon with the OpenSabis team.",
-      alt: "Hackathon UAE certificate of participation for Omar Albogdady for taking part in the Dubai Hackathon with the OpenSabis team."
-    },
-    {
-      src: "assets/achievements/achievement-16.webp",
-      width: 1200,
-      height: 902,
-      title: "UAE Hackathon 2026 — Certificate of Appreciation",
-      date: "November 2026",
-      description: "Recognized by TDRA for valuable participation in the UAE Hackathon 2026.",
-      alt: "TDRA Certificate of Appreciation for Omar Albogdady for valuable participation in the UAE Hackathon 2026."
+      height: 1600,
+      title: "World Mathematics Team Championship Qatar 2024 — Top Team",
+      date: "2024",
+      description: "Received the Top Team trophy at the World Mathematics Team Championship Qatar.",
+      alt: "Glass trophy on a white cushion reading Top Team and World Mathematics Team Championship Qatar 2024, with the Qatar Foundation logo."
     },
     {
       src: "assets/achievements/achievement-17.jpg",
@@ -171,24 +190,6 @@
       date: "2023",
       description: "Omar won a trophy at the QF Schools STEM Day 2023.",
       alt: "Omar won a trophy at the QF Schools STEM Day 2023."
-    },
-    {
-      src: "assets/achievements/achievement-18.jpeg",
-      width: 1200,
-      height: 675,
-      title: "QCPC — High school teams",
-      date: "September 28, 2024",
-      description: "Omar and his teammate won 5th place at QCPC (Qatar Collegiate Programming Contest.",
-      alt: "Omar and his teammate won 5th place at QCPC (Qatar Collegiate Programming Contest."
-    },
-    {
-      src: "assets/achievements/achievement-19.webp",
-      width: 1152,
-      height: 2048,
-      title: "QCPC — Team Optical Sparks",
-      date: "September 28, 2024",
-      description: "Omar and a teammate competing at QCPC (Qatar Collegiate Programming Contest), at the Optical Sparks team table.",
-      alt: "Omar and a teammate competing at QCPC (Qatar Collegiate Programming Contest), at the Optical Sparks team table."
     },
   ];
 
